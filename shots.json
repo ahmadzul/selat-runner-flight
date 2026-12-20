@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-coast-rings.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "2-final-runway.jpg", "query": "?shot=runway&seed=1" },
+  { "name": "3-cockpit-storm.jpg", "query": "?shot=cockpit&seed=1" },
+  { "name": "4-landing-summary.jpg", "query": "?shot=victory&seed=1" }
+]
